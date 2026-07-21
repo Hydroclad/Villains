@@ -1,0 +1,35 @@
+state = {
+	id = 388
+	name = "STATE_388"
+	manpower = 537000
+	state_category = rural
+
+	resources = {
+		tungsten = 8 # was: 16
+		coal = 4 # initial distribution = with infra 12.6 / 1280 total
+	}
+
+	history = {
+
+		owner = USA
+		add_core_of = USA
+
+		buildings = {
+			infrastructure = 2
+		}
+		
+		victory_points = {
+			4860 1 # Great Falls
+		}
+
+		# Hungry Horse Dam
+		#1854 = { dam = 1 }
+
+	}
+
+	provinces = {
+		1767 1851 1857 4741 4857 4860 4863 7760 7880 7883 10587 10593 10624 10706 11712 12572 12585 
+	}
+
+	local_supplies = 0.0 
+}

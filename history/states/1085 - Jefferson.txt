@@ -1,0 +1,27 @@
+
+state={
+	id=1085
+	name="STATE_1085"
+	manpower = 5677248
+	
+	state_category = pastoral
+	
+	resources={
+		oil=5 # was: 350 #2025-12-12: was: 180
+	}
+
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 1 #was: 6
+		}
+		add_core_of = USA
+		
+	}
+
+	provinces={
+		610 710 766 781 3588 3644 4331 6482 6665 6745 6772 9730 10159 11698
+	}
+
+	local_supplies=0.0 
+}

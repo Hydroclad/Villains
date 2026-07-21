@@ -1,0 +1,54 @@
+ideas = {
+	country = {
+		VILLAIN_IDEA_Army_of_the_Dead_1 = {
+			modifier = {
+				army_org_factor = 2
+				winter_attrition_factor = -1	
+				heat_attrition = 0.75
+				out_of_supply_factor = -1
+				army_attack_factor = -0.75
+				army_defence_factor = -0.75
+				army_core_attack_factor = 0.75
+				army_core_defence_factor = 0.75
+			}
+		}
+		VILLAIN_IDEA_Army_of_the_Dead_2 = {
+			modifier = {
+				army_org_factor = 2
+				winter_attrition_factor = -1	
+				heat_attrition = 0.75
+				out_of_supply_factor = -1
+				army_attack_factor = -0.75
+				army_defence_factor = -0.75
+				army_core_attack_factor = 0.9
+				army_core_defence_factor = 0.9
+			}
+		}
+		VILLAIN_IDEA_Army_of_the_Dead_3 = {
+			modifier = {
+				army_org_factor = 2
+				winter_attrition_factor = -1	
+				heat_attrition = 0.75
+				out_of_supply_factor = -1
+				army_attack_factor = -0.75
+				army_defence_factor = -0.75
+				army_core_attack_factor = 1.05
+				army_core_defence_factor = 1.05
+			}
+		}
+		VILLAIN_IDEA_Army_of_the_Dead_4 = {
+			modifier = {
+				army_org_factor = 2
+				winter_attrition_factor = -1	
+				heat_attrition = 0.75
+				out_of_supply_factor = -1
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				army_claim_attack_factor = 0.5
+				army_claim_defence_factor = 0.5
+				army_core_attack_factor = 0.5
+				army_core_defence_factor = 0.6
+			}
+		}
+	}
+}

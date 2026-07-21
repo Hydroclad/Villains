@@ -1,0 +1,23 @@
+
+state={
+	id=1084
+	name="STATE_1084"
+	manpower = 3785
+	
+	state_category = pastoral
+
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = USA
+
+	}
+
+	provinces={
+		1414 3471 4274 4347 4826 7398 7721 7865 10151 10305 10625 12183 12553 
+	}
+
+	local_supplies=0.0 
+}

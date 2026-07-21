@@ -1,0 +1,13 @@
+leader_traits = {
+
+	tsar_nicholas_the_immortal = {
+		random = no
+		drift_defence_factor = 1
+		disabled_ideas = 1
+		stability_factor = 1
+		war_support_factor = 1
+		ai_focus_aggressive_factor = 1
+		unit_infantry_design_cost_factor = -0.4
+		improve_relations_maintain_cost_factor = 10
+	}
+}

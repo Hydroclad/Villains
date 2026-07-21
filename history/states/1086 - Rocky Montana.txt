@@ -1,0 +1,30 @@
+state = {
+	id = 1086
+	name = "STATE_1086"
+	manpower = 605
+	state_category = rural
+
+	resources = {
+		tungsten = 3 # was: 16
+		coal = 3 # initial distribution = with infra 12.6 / 1280 total
+	}
+
+	history = {
+
+		owner = USA
+		add_core_of = USA
+
+		buildings = {
+			infrastructure = 1
+		}
+		# Hungry Horse Dam
+		#1854 = { dam = 1 }
+
+	}
+
+	provinces = {
+		1736 1854 4838 6742 7779 12676 
+	}
+
+	local_supplies = 0.0 
+}
